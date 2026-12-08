@@ -62,3 +62,6 @@ site/.quarto/
 
 # OS
 Thumbs.db
+
+# Outreach contact data (personal data, never commit; repo is public)
+outreach/private/

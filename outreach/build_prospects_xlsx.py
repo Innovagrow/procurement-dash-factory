@@ -10,6 +10,7 @@ Also writes a mail-merge CSV (one row per contact) next to the workbook.
 import csv
 import json
 import os
+import re
 import sys
 
 from openpyxl import Workbook
@@ -40,7 +41,8 @@ STATUSES = ["Not sent", "Sent", "Follow-up 1 sent", "Follow-up 2 sent", "Replied
 COLUMNS = [
     ("#", None, 5, False),
     ("Segment", "segment", 9, False),
-    ("Company", "company_name", 26, False),
+    ("Company", "company_short", 24, False),
+    ("Legal / Full Name", "company_name", 26, False),
     ("Website", "website", 26, True),
     ("Industry", "industry", 22, False),
     ("City", "city", 14, False),
@@ -71,9 +73,40 @@ COLUMNS = [
 ]
 
 
+LEGAL_SUFFIX = re.compile(r",?\s+(Inc\.?|LLC|L\.L\.C\.|Corp\.?|Corporation|Co\.|Ltd\.?|PBC|P\.B\.C\.|PLLC|LLP)$", re.I)
+
+
+def short_name(full):
+    """Everyday company name for the email ({{Company}}): no Inc./LLC, brand from 'dba' or a brand in brackets."""
+    name = (full or "").strip()
+    m = re.search(r"\((?:dba|d/b/a|doing business as)\s+([^)]+)\)", name, re.I)
+    if m:
+        return m.group(1).strip()
+    m = re.match(r"^(.*?)\s*\(([^)]+)\)\s*$", name)
+    if m:
+        base, inner = m.group(1).strip(), m.group(2).strip()
+        base_clean = LEGAL_SUFFIX.sub("", base).strip()
+        if inner.lower().startswith("formerly"):
+            name = base_clean
+        elif len(inner) <= 5 and inner.isupper():          # abbreviation, e.g. (NS2)
+            name = base_clean
+        elif inner.lower().startswith(base_clean.lower()):  # PIRL (PIRL Network)
+            name = base_clean
+        else:                                               # brand in brackets, e.g. Tangram Robotics (Tangram Vision)
+            name = inner
+    prev = None
+    while prev != name:
+        prev, name = name, LEGAL_SUFFIX.sub("", name).strip()
+    return name
+
+
 def load(path):
     with open(path, encoding="utf-8") as f:
-        return json.load(f)
+        d = json.load(f)
+    for key in ("records", "reserve", "dropped"):
+        for rec in d.get(key, []):
+            rec.setdefault("company_short", short_name(rec.get("company_name")))
+    return d
 
 
 def cell_value(rec, key):
@@ -260,7 +293,7 @@ def main():
         for rec in st["records"] + sme["records"]:
             if rec.get("contact_email"):
                 w.writerow([rec.get("segment"), rec.get("contact_first_name"), rec.get("contact_last_name"), rec.get("contact_title"),
-                            rec.get("contact_email"), rec.get("email_confidence"), rec.get("company_name"), rec.get("hook_sentence"), rec.get("website")])
+                            rec.get("contact_email"), rec.get("email_confidence"), rec.get("company_short"), rec.get("hook_sentence"), rec.get("website")])
     print(json.dumps({"xlsx": out, "csv": csv_path, "startups": len(st["records"]), "smes": len(sme["records"]),
                       "reserve": len(st.get("reserve", [])) + len(sme.get("reserve", [])),
                       "dropped": len(st.get("dropped", [])) + len(sme.get("dropped", []))}))

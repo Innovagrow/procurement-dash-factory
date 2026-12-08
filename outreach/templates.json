@@ -3,43 +3,38 @@
   "subject_lines": [
    "what breaks first at {{Company}}?",
    "outside view on {{Company}}",
-   "growth scorecard for {{Company}}",
+   "{{Company}}'s go-to-market",
    "{{Company}}'s next stage",
-   "{{Company}}: tech, process, market"
+   "{{Company}}: product, process, market"
   ],
-  "body": "Dear {{FirstName}},\n\n{{Hook}} That's why I'm writing.\n\nI'm Jordan at Damasol, a business and IT consultancy in Cyprus (EU) that works with founders. As {{Company}} scales, what breaks first: the product stack, the processes, or the market math?\n\nWe offer a free evaluation of all three, useful before a board meeting or raise: a written scorecard in [N] business days, a 30-minute walkthrough call, and your top 3 opportunities with estimated impact on runway or revenue. Estimates, not promises.\n\nWe measure:\n- Tech: release frequency, cloud cost per customer\n- Business: CAC payback, burn multiple, activation-to-paid conversion\n- Market: TAM/SAM/SOM\n\nYou answer a [15]-minute questionnaire and share only what you choose [NDA on request]. [We do this to grow our US client base.] Any paid follow-on work is optional.\n\nOur team brings [X+] years in data and digital transformation, has worked alongside the European Commission and International Hellenic University, and runs its own SaaS product, Ethileo.\n\nShall I send the 5 questions we start with?\n\nBest,",
-  "follow_up_1": "Dear {{FirstName}},\n\nA quick follow-up in case my note got buried. For {{Company}}, the scorecard would put numbers on CAC payback, burn multiple and activation, then rank the 3 changes likely to matter most, with an estimated effect on runway and revenue.\n\nWhy free? [We do this to grow our US client base.] From your side: a [15]-minute questionnaire and one 30-minute call.\n\nShould I send the 5 questions?\n\nBest,",
-  "follow_up_2": "Dear {{FirstName}},\n\nI don't want to crowd your inbox, so this is my last note. If an outside read on {{Company}}'s tech, processes and market numbers would help before your next board meeting or raise, just reply \"yes\" and I'll send the 5 starter questions. If someone else on the team owns this, a pointer would be appreciated.\n\nEither way, I won't follow up again. Rooting for you and the team.\n\nBest,",
+  "body": "Dear {{FirstName}},\n\n{{Hook}} That's why I'm writing.\n\nI'm Jordan at Damasol, a business and IT consultancy in Cyprus (EU) that works with founders. As {{Company}} scales, what breaks first: the product, the processes, or the go-to-market?\n\nWe'd like to offer one or two free working sessions to evaluate all three: your technology, your business processes and your market potential. You leave with your top 3 opportunities, each with an estimated impact on revenue or runway. Estimates, not promises.\n\nIn the sessions we look at:\n- Product: activation, retention, time to ship key features\n- Go-to-market: ideal customer profile, CAC payback, conversion, sales cycle\n- Market: TAM/SAM/SOM and the next segment worth winning\n\nOur team has deep, hands-on experience building products and go-to-market strategies, including our own SaaS platform, Ethileo, and has worked alongside the European Commission and International Hellenic University. [We offer these sessions free because we are growing our US client base.] Any paid follow-on work is optional.\n\nWould you be open to a first session in the next couple of weeks?\n\nBest,",
+  "follow_up_1": "Dear {{FirstName}},\n\nA quick follow-up in case my note got buried. In one or two sessions, we would map {{Company}}'s product, go-to-market and market potential with you, then rank the 3 changes likely to matter most for revenue and runway.\n\nWhy free? [We are growing our US client base.] From your side: one or two online sessions at a time that suits you.\n\nWould a first session in the next couple of weeks work?\n\nBest,",
+  "follow_up_2": "Dear {{FirstName}},\n\nI don't want to crowd your inbox, so this is my last note. If an outside view on {{Company}}'s product, go-to-market and market potential would help before your next board meeting or raise, just reply \"yes\" and I'll suggest a few times for a first session. If someone else on the team owns this, a pointer would be appreciated.\n\nEither way, I won't follow up again. Rooting for you and the team.\n\nBest,",
   "kpis": [
    {
-    "area": "Technology",
-    "kpi": "Release frequency and lead time for changes",
-    "what_they_get": "Where the delivery pipeline slows shipping, with fixes ranked by effort and an estimate of the engineering hours they could free up."
+    "area": "Product",
+    "kpi": "Activation and retention",
+    "what_they_get": "Where users drop off or churn, and which product changes would likely move the numbers most, with an estimated revenue range."
    },
    {
-    "area": "Technology",
-    "kpi": "Cloud cost per customer (infrastructure spend / active customers)",
-    "what_they_get": "An infrastructure cost breakdown per customer and an estimated monthly savings range from rightsizing or architecture changes."
+    "area": "Product",
+    "kpi": "Time to ship key features",
+    "what_they_get": "What slows the roadmap down and how to focus it on what customers pay for."
    },
    {
-    "area": "Business / unit economics",
-    "kpi": "CAC payback (months) and LTV:CAC",
-    "what_they_get": "Payback by acquisition channel, plus an estimate of how much shifting spend between channels could shorten it."
+    "area": "Go-to-market",
+    "kpi": "Ideal customer profile and positioning",
+    "what_they_get": "A sharper definition of who buys, why, and the message that wins them."
    },
    {
-    "area": "Business / finance",
-    "kpi": "Burn multiple (net burn / net new ARR)",
-    "what_they_get": "What the current burn multiple implies for runway, and an estimate of the months of runway the top 3 opportunities could add."
-   },
-   {
-    "area": "Business / product funnel",
-    "kpi": "Activation rate and trial-to-paid (or free-to-paid) conversion",
-    "what_they_get": "The funnel step that loses the most users, with an estimated revenue range from improving it."
+    "area": "Go-to-market",
+    "kpi": "CAC payback, conversion rate, sales cycle length",
+    "what_they_get": "Which channels pay back fastest and where deals stall, with an estimate of the effect on runway."
    },
    {
     "area": "Market potential",
-    "kpi": "TAM / SAM / SOM for the core and next target segment",
-    "what_they_get": "A bottom-up market sizing with the assumptions shown, reusable in an investor deck, and the most reachable next segment marked."
+    "kpi": "TAM / SAM / SOM and the next segment",
+    "what_they_get": "A bottom-up market sizing with assumptions shown (reusable in an investor deck) and the most reachable next segment."
    }
   ]
  },
@@ -48,65 +43,48 @@
    "hours your team could get back",
    "outside view on {{Company}}'s operations",
    "{{Company}}'s order-to-cash time",
-   "idea for {{Company}}'s operations",
-   "growth scorecard for {{Company}}"
+   "idea for {{Company}}'s growth",
+   "{{Company}}: process, tech, market"
   ],
-  "body": "Dear {{FirstName}},\n\n{{Hook}} That's why I'm writing.\n\nI'm Jordan at Damasol, a business and IT consultancy in Cyprus (EU). How many hours a week does your team spend re-keying orders, chasing invoices or building reports by hand?\n\nWe offer a free evaluation of {{Company}}'s technology, processes and market potential: a written scorecard in [N] business days, a 30-minute walkthrough call, and your top 3 opportunities with estimated impact in hours or dollars. Estimates, not promises.\n\nWe measure:\n- Hours per week that could be automated\n- Order-to-cash time; days to get paid (DSO)\n- Gross margin by product line; inventory turns\n- Days until month-end numbers are ready\n- Customer retention; share of sales won online\n\nYou answer a [15]-minute questionnaire and share only what you choose [NDA on request]. [We do this to grow our US client base.] Any paid follow-on work is optional.\n\nOur team brings [X+] years in operations, automation and Power BI reporting, and has worked alongside the European Commission and International Hellenic University.\n\nShall I send our 5 starter questions?\n\nBest regards,",
-  "follow_up_1": "Dear {{FirstName}},\n\nFollowing up in case my note got buried. For {{Company}}, the scorecard would show the manual hours a week that could be automated, the days that could come off your order-to-payment time, and how fast month-end numbers reach you, each with an estimated impact.\n\nWhy free? [We do this to grow our US client base.] From your side: a [15]-minute questionnaire and one 30-minute call.\n\nShall I send the 5 questions, or would you rather cover them by phone?\n\nBest regards,",
-  "follow_up_2": "Dear {{FirstName}},\n\nI don't want to crowd your inbox, so this is my last note. If an outside look at {{Company}}'s manual workload, cash cycle and margins would help with next year's planning, just reply \"yes\" and I'll send the starter questions. If someone else handles operations or finance, a pointer would be appreciated.\n\nEither way, I won't follow up again. Thank you for your time.\n\nBest regards,",
+  "body": "Dear {{FirstName}},\n\n{{Hook}} That's why I'm writing.\n\nI'm Jordan at Damasol, a business and IT consultancy in Cyprus (EU). How many hours a week does your team spend re-keying orders, chasing invoices or building reports by hand?\n\nWe'd like to offer one or two free working sessions to evaluate {{Company}}'s technology, business processes and market potential. You leave with your top 3 opportunities, each with an estimated impact in hours or dollars. Estimates, not promises.\n\nIn the sessions we look at:\n- Hours per week that could be automated\n- Order-to-cash time and days to get paid (DSO)\n- Gross margin by product line\n- Customer retention and share of sales won online\n- New products or markets with the most potential\n\nOur team has deep, hands-on experience building products and go-to-market strategies, and has worked alongside the European Commission and International Hellenic University. [We offer these sessions free because we are growing our US client base.] Any paid follow-on work is optional.\n\nWould you be open to a first session in the next couple of weeks?\n\nBest regards,",
+  "follow_up_1": "Dear {{FirstName}},\n\nFollowing up in case my note got buried. In one or two sessions, we would map where {{Company}} loses hours to manual work, where cash gets stuck between order and payment, and which products or markets have the most room to grow.\n\nWhy free? [We are growing our US client base.] From your side: one or two online sessions at a time that suits you.\n\nWould a first session in the next couple of weeks work, or would you prefer a short call first?\n\nBest regards,",
+  "follow_up_2": "Dear {{FirstName}},\n\nI don't want to crowd your inbox, so this is my last note. If an outside look at {{Company}}'s manual workload, cash cycle and growth options would help with next year's planning, just reply \"yes\" and I'll suggest a few times for a first session. If someone else handles operations or growth, a pointer would be appreciated.\n\nEither way, I won't follow up again. Thank you for your time.\n\nBest regards,",
   "kpis": [
    {
     "area": "Business processes",
     "kpi": "Manual hours per week that could be automated",
-    "what_they_get": "A list of repetitive tasks (order entry, invoicing, reporting, approvals) ranked by hours, with an estimate of the annual hours and payroll cost automation could free up."
+    "what_they_get": "Repetitive tasks (order entry, invoicing, reporting, approvals) ranked by hours, with an estimate of the annual hours and payroll cost that could be freed."
    },
    {
     "area": "Business processes / cash",
-    "kpi": "Order-to-cash cycle time (order to payment) and DSO (days to get paid)",
-    "what_they_get": "A step-by-step map of where orders and invoices stall, with an estimate of the days that could be cut and the working capital that could be freed."
+    "kpi": "Order-to-cash time and DSO (days to get paid)",
+    "what_they_get": "Where orders and invoices stall, with an estimate of the days that could be cut and the cash that could be freed."
    },
    {
-    "area": "Profitability / operations",
-    "kpi": "Gross margin by product line and inventory turns",
-    "what_they_get": "Which product lines actually make money and where stock sits too long, with an estimate of the margin or cash at stake."
-   },
-   {
-    "area": "Technology / reporting",
-    "kpi": "Days until month-end numbers are ready (reporting turnaround)",
-    "what_they_get": "An assessment of current reports and data sources, plus a plan and effort estimate for automated dashboards (e.g. Power BI)."
+    "area": "Profitability",
+    "kpi": "Gross margin by product line",
+    "what_they_get": "Which products really make money and where margin leaks."
    },
    {
     "area": "Market potential",
-    "kpi": "Customer retention / repeat-purchase rate",
-    "what_they_get": "Retention by customer segment, with an estimate of the revenue at stake from customers who stop buying."
+    "kpi": "Customer retention and share of sales won online",
+    "what_they_get": "Revenue at stake from customers who stop buying, and how much of the market is reachable online."
    },
    {
-    "area": "Market potential",
-    "kpi": "Share of sales and leads won online",
-    "what_they_get": "Where online sales and lead generation stand today, with an estimated range for the most promising untapped channel or market."
+    "area": "Market potential / go-to-market",
+    "kpi": "New products or markets with the most potential",
+    "what_they_get": "The most promising growth move and a go-to-market outline for it, with an estimated revenue range."
    }
   ]
  },
  "signature": "Jordan T. [Last name]\n[Title], Damasol Limited\ndamasol.io | jordan.t@damasol.io | [phone]",
  "footer": "--\nThis is a business offer from Damasol Limited, [street address], Limassol, Cyprus. You are receiving it because of your role at {{Company}}. We found your business contact details in public sources (such as your company website or professional profiles) and use them, on the basis of legitimate interest, only to contact you about our services. To opt out, reply \"unsubscribe\" and we will not contact you again; you can also ask us to delete your details at any time. Privacy policy and your rights: damasol.io/privacy-policy",
  "placeholders_to_confirm": [
-  "Confirm exact wording of the European Commission / IHU relationship. The body says 'has worked alongside the European Commission and International Hellenic University'. If it was a specific programme or project, name it. Never write 'our partners include' and never use the EU emblem.",
-  "[street address]: a real, valid postal address in Limassol, Cyprus. CAN-SPAM requires it in every email, including both follow-ups.",
-  "[Last name], [Title], [phone] in the signature. Optional: add Jordan's LinkedIn profile URL as a last signature line, since a verifiable person is the strongest trust signal for a cold email from abroad. This adds one link to the signature, not to the body.",
-  "[X+] years (both bodies): a real figure, and say whether it is company or team experience. If there is no real figure, delete it so the sentence reads 'Our team has worked alongside the European Commission...'. Never estimate it.",
-  "[N] business days: the real delivery time for the written scorecard.",
-  "[15]-minute questionnaire: the real time it takes. Write the '5 questions we start with' document before launch, because every CTA promises it.",
-  "[NDA on request]: if Damasol will sign NDAs, replace it with '(NDA on request)'. If not, delete it and keep 'share only what you choose'.",
-  "[We do this to grow our US client base.] (main bodies and follow-up 1): the honest reason the evaluation is free. Confirm it or replace it with the true reason. Alternative: 'We are expanding our work with US companies and take on [N] of these evaluations each month.' Use it only if capacity really is limited, and do not add the word 'free' a second time.",
-  "'Any paid follow-on work is optional': confirm there are no hidden conditions (no required testimonial, case study or reuse of their data). Otherwise disclose them.",
-  "Confirm the deliverable exists as promised: a scorecard template, a 30-minute walkthrough call, and the top 3 opportunities, each with an estimated impact (hours, days, dollars, runway or revenue).",
-  "Confirm Ethileo may be named as Damasol's own SaaS product (startup version only; it was removed from the SME version).",
-  "ADVISION and IVAYA Collections were removed from the emails. Name them in outreach only with their written permission.",
-  "Positioning: startups get 'a business and IT consultancy in Cyprus (EU) that works with founders' and SMEs get 'a business and IT consultancy in Cyprus (EU)'. Confirm this fits the 'entrepreneurship organization' role. Recipients will google Damasol, so make damasol.io and the LinkedIn page mention supporting growing companies and the evaluation offer.",
-  "Optional, if true: a line for wary SME owners such as 'We work remotely and hold calls on US business hours.' Adding it means cutting a similar number of words elsewhere, because the SME body is already at 171 words without the hook.",
-  "Footer: 'such as your company website or professional profiles' must match the source logged for each contact in the Excel. 'Only to contact you about our services' must stay true: never sell or share the list.",
-  "damasol.io/privacy-policy must cover B2B prospecting before the first send (GDPR Art. 14): who the controller is, the purpose, legitimate interest backed by a documented assessment, data categories and source, retention, recipients (including US email or CRM tools and the transfer safeguards), the right to object, and the right to complain to the Cyprus Commissioner for Personal Data Protection.",
-  "{{Hook}}: one factual, verifiable sentence per company, ending with a period, at most 15 words (keeps the SME email at or under 190 words). Fallback for rows without research, only if true: startup 'I came across {{Company}} while looking at early-stage companies in [sector].' SME 'I came across {{Company}} while looking at established [industry] businesses in [state].'",
-  "{{FirstName}} must be a real first name (not 'Info', a full name or a company name), and {{Company}} must use the everyday short name without Inc./LLC. Skip any row where either is missing. QA so that no raw {{tag}} or [bracket] is ever sent."
+  "[street address]: Damasol's postal address in Limassol (required by US CAN-SPAM in every email).",
+  "[Last name], [Title], [phone] in the signature.",
+  "Reason the sessions are free (body + follow-up 1): confirm or replace the bracketed sentence.",
+  "Exact wording of the European Commission / International Hellenic University relationship ('worked alongside' unless a programme name is given).",
+  "Ethileo may be named as Damasol's own SaaS (startup version).",
+  "damasol.io/privacy-policy should include a short B2B outreach section (GDPR Art. 14)."
  ]
 }

@@ -29,6 +29,7 @@ import imaplib
 import json
 import os
 import random
+import re
 import smtplib
 import ssl
 import sys
@@ -167,9 +168,17 @@ def main():
         else:
             subject = "Re: " + prior[0]["subject"] if prior else render(seg_tpl["subject_lines"][0], row)
         body = render(seg_tpl[stage["key"]], row)
-        if a.stage == "first" and signature and signature.splitlines()[0] not in body:
-            body += "\n\n" + signature
-        body += "\n\n--\n" + footer
+        # Every message (first touch and follow-ups): sign-off in body, then signature, then CAN-SPAM/GDPR footer
+        if signature and signature.splitlines()[0] not in body:
+            body += "\n" + signature
+        body += "\n\n" + render(footer if footer.startswith("--") else "--\n" + footer, row)
+
+        # QA gate: never send an unfilled [placeholder] or {{merge tag}}
+        leftovers = re.findall(r"\[[^\]]+\]|\{\{[^}]+\}\}", subject + "\n" + body)
+        if leftovers:
+            print(f"  [{n}] SKIPPED {row['Company']}: unfilled placeholder(s) {sorted(set(leftovers))[:4]}")
+            if a.send:
+                continue
 
         msg = EmailMessage()
         msg["From"] = formataddr((FROM_NAME, FROM_ADDR))

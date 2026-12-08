@@ -73,31 +73,52 @@ COLUMNS = [
 ]
 
 
-LEGAL_SUFFIX = re.compile(r",?\s+(Inc\.?|LLC|L\.L\.C\.|Corp\.?|Corporation|Co\.|Ltd\.?|PBC|P\.B\.C\.|PLLC|LLP)$", re.I)
+LEGAL_SUFFIX = re.compile(r",?\s+(Inc\.?|LLC|L\.L\.C\.|Corp\.?|Corporation|Company|Co\.|Ltd\.?|PBC|P\.B\.C\.|PLLC|LLP|PC|P\.C\.)$", re.I)
+HAS_LEGAL = re.compile(r"\b(Inc\.?|LLC|Corp\.?|Corporation|Co\.|Ltd\.?|PC|dba)\b", re.I)
 
 
-def short_name(full):
-    """Everyday company name for the email ({{Company}}): no Inc./LLC, brand from 'dba' or a brand in brackets."""
-    name = (full or "").strip()
-    m = re.search(r"\((?:dba|d/b/a|doing business as)\s+([^)]+)\)", name, re.I)
-    if m:
-        return m.group(1).strip()
-    m = re.match(r"^(.*?)\s*\(([^)]+)\)\s*$", name)
-    if m:
-        base, inner = m.group(1).strip(), m.group(2).strip()
-        base_clean = LEGAL_SUFFIX.sub("", base).strip()
-        if inner.lower().startswith("formerly"):
-            name = base_clean
-        elif len(inner) <= 5 and inner.isupper():          # abbreviation, e.g. (NS2)
-            name = base_clean
-        elif inner.lower().startswith(base_clean.lower()):  # PIRL (PIRL Network)
-            name = base_clean
-        else:                                               # brand in brackets, e.g. Tangram Robotics (Tangram Vision)
-            name = inner
+def _clean(name):
+    name = re.sub(r"\s+(dba|d/b/a)\s+.*$", "", name, flags=re.I).split(" | ")[0].strip()
     prev = None
     while prev != name:
         prev, name = name, LEGAL_SUFFIX.sub("", name).strip()
     return name
+
+
+def short_name(full, hook=""):
+    """Everyday company name for {{Company}}: no Inc./LLC, and the same brand the hook sentence uses.
+
+    Handles both 'Legal Inc. (Brand)' and 'Brand (Legal Entity, Inc.)' conventions; the hook decides when it can.
+    """
+    full = (full or "").strip()
+    hook_l = (hook or "").lower()
+    m = re.match(r"^(.*?)\s*\(([^)]+)\)\s*$", full)
+    if not m:
+        return _clean(full)
+    outer, inner = m.group(1).strip(), m.group(2).strip()
+    dba = re.search(r"(?:dba|d/b/a|doing business as)\s+(.+)$", inner, re.I)
+    cands = ([dba.group(1).strip()] if dba else []) + [_clean(outer), _clean(inner)]
+    cands = [c for c in cands if c and not c.lower().startswith("formerly")]
+    for c in cands:                                   # 1) full name appears in the hook
+        if re.search(r"(?<![a-z])" + re.escape(c.lower()) + r"(?![a-z])", hook_l):
+            return c
+    for c in cands:                                   # 2) its first distinctive word appears in the hook
+        w = c.split()[0].lower()
+        if len(w) > 2 and re.search(r"(?<![a-z])" + re.escape(w) + r"(?![a-z])", hook_l):
+            return c
+    if inner.lower().startswith("formerly") or HAS_LEGAL.search(inner):
+        return _clean(outer)                          # Brand (Legal Entity, Inc.)
+    if len(inner) <= 5 and inner.isupper():
+        return _clean(outer)                          # Name (ABBR)
+    if inner.lower().startswith(_clean(outer).lower()):
+        return _clean(outer)                          # PIRL (PIRL Network)
+    return _clean(inner)                              # Legal Name Inc. (Brand)
+
+
+# Hand-checked exceptions where the rule picks an awkward name
+SHORT_NAME_OVERRIDES = {
+    "Klein's Kosher Pickle Company (Mrs. Klein's Pickles)": "Mrs. Klein's Pickles",
+}
 
 
 def load(path):
@@ -105,7 +126,9 @@ def load(path):
         d = json.load(f)
     for key in ("records", "reserve", "dropped"):
         for rec in d.get(key, []):
-            rec.setdefault("company_short", short_name(rec.get("company_name")))
+            full = rec.get("company_name")
+            rec["company_short"] = (rec.get("company_short_override") or SHORT_NAME_OVERRIDES.get(full)
+                                   or short_name(full, rec.get("hook_sentence", "")))
     return d
 
 

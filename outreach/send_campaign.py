@@ -52,8 +52,13 @@ STAGES = {
 }
 
 
+def possessive(name):
+    name = str(name or "").strip()
+    return name + "'" if name.endswith("s") else name + "'s"
+
+
 def render(text, row):
-    out = text or ""
+    out = (text or "").replace("{{Company}}'s", possessive(row["Company"]))
     for tag, val in (("{{FirstName}}", row["First Name"]), ("{{Company}}", row["Company"]), ("{{Hook}}", row.get("Personalization Hook") or "")):
         out = out.replace(tag, str(val or "").strip())
     return out.strip()

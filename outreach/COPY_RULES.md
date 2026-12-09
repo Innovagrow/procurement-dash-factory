@@ -13,11 +13,12 @@ Standing rules from Jordan for every outreach email, follow-up and variation. Ap
 6. **Estimates, not promises.** Never invent numbers, clients, results or testimonials.
 
 ## Wording
-7. **Greeting:** "Dear {{FirstName}}," with the recipient's first name.
-8. **No tool or tech-stack names**, such as Power BI or Azure.
-9. **No location** (Cyprus, EU, Limassol) anywhere in the email body.
-10. **Plain US business English.** No hype words, no exclamation marks, at most one link.
+7. **Humble tone, not cocky.** Use at most one "I" per paragraph, ideally only "I'm Jordan from Damasol". Speak as "we" (Damasol) and focus on "you" and their company. Don't lecture or imply they run their business wrong. Avoid résumé-style self-praise and prefer soft verbs (help, map together, could look like).
+8. **Greeting:** "Dear {{FirstName}}," with the recipient's first name.
+9. **No tool or tech-stack names**, such as Power BI or Azure.
+10. **No location** (Cyprus, EU, Limassol) anywhere in the email body.
+11. **Plain US business English.** No hype words, no exclamation marks, at most one link.
 
 ## Legal (required)
-11. **Every email, follow-ups included, ends with the legal footer.** It contains a valid postal address (US CAN-SPAM; it can be a US PO box or virtual mailbox), a reply "unsubscribe" opt-out, the public-source and legitimate-interest notice, and the privacy-policy link (GDPR Art. 14).
-12. **No unfilled [placeholder] or {{tag}} may ever be sent.** `send_campaign.py` enforces this.
+12. **Every email, follow-ups included, ends with the legal footer.** It contains a valid postal address (US CAN-SPAM; it can be a US PO box or virtual mailbox), a reply "unsubscribe" opt-out, the public-source and legitimate-interest notice, and the privacy-policy link (GDPR Art. 14).
+13. **No unfilled [placeholder] or {{tag}} may ever be sent.** `send_campaign.py` enforces this.

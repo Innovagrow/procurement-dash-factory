@@ -3,113 +3,104 @@
   "subject_lines": [
    "{{Company}}'s next level",
    "outside view on {{Company}}",
+   "growth evaluation for {{Company}}",
    "{{Company}}: tech, process, market",
-   "{{Company}}'s go-to-market",
-   "{{Company}}'s next stage"
+   "idea for {{Company}}'s growth"
   ],
-  "body": "Dear {{FirstName}},\n\n{{Hook}} That's why I'm writing.\n\nI'm Jordan from Damasol. Our team works with founders as business architects, go-to-market architects and business developers, and our approach is to look at the whole company, not one function. We have built products and go-to-market strategies with companies, startups and universities, and we run our own SaaS platform, Ethileo.\n\nWe'd like to offer {{Company}} one or two free working sessions. You get:\n- An evaluation of your technology, business processes and market potential\n- An exact picture of how your business works today and the dynamics behind it\n- The next level: where {{Company}} can go from here\n- Your top 3 opportunities, ranked, each with an estimated impact in hours, dollars or runway\n\nKPIs we look at: activation, retention, time to ship features, ideal customer, cost to win a customer, conversion, sales cycle and market size.\n\nNo obligation: all impact figures are estimates, not promises, and any paid follow-on work is optional. [We offer these sessions free because we are growing our US client base.]\n\nWould you be open to a first session in the next couple of weeks?\n\nBest,",
-  "follow_up_1": "Dear {{FirstName}},\n\nA quick follow-up in case my note got buried. In one or two sessions, we would map {{Company}}'s product, go-to-market and market potential with you, then rank the 3 changes likely to matter most for revenue and runway.\n\nWhy free? [We are growing our US client base.] From your side: one or two online sessions at a time that suits you.\n\nWould a first session in the next couple of weeks work?\n\nBest,",
-  "follow_up_2": "Dear {{FirstName}},\n\nI don't want to crowd your inbox, so this is my last note. If an outside view on {{Company}}'s product, go-to-market and market potential would help before your next board meeting or raise, just reply \"yes\" and I'll suggest a few times for a first session. If someone else on the team owns this, a pointer would be appreciated.\n\nEither way, I won't follow up again. Rooting for you and the team.\n\nBest,",
+  "body": "Dear {{FirstName}},\n\n{{Hook}} That's why I'm writing.\n\nI'm Jordan from Damasol, an organization that works with entrepreneurs and growing companies. Our team combines business architecture, go-to-market strategy and business development, and we look at the whole business, not one part of it. We offer {{Company}} a free evaluation in one or two working sessions: you get an outside view of your technology, business processes and market potential, a clear read on the dynamics and strengths that drive your growth, and the opportunities with the most potential to take you to the next level, including where AI can make a real difference. You keep everything we find, with no obligation, and you benefit from our experience with companies, startups and universities across different markets.\n\nKPIs we look at include activation, retention, time to ship features, ideal customer, cost to win a customer, conversion, sales cycle and market size. We have also worked alongside the European Commission and International Hellenic University.\n\nWould you be open to a first session in the next couple of weeks?\n\nBest,",
+  "follow_up_1": "Dear {{FirstName}},\n\nA quick follow-up in case my note got buried. The free evaluation is one or two working sessions on {{Company}}'s technology, business processes and market potential, focused on what drives your growth and where your next opportunities are, including AI. You keep everything we find, with no obligation.\n\nWould a first session in the next couple of weeks work?\n\nBest,",
+  "follow_up_2": "Dear {{FirstName}},\n\nI don't want to crowd your inbox, so this is my last note. If an outside view of {{Company}}'s growth opportunities would be useful, just reply \"yes\" and I'll suggest a few times for a first session. If someone else on your team is the right person, a pointer would be appreciated.\n\nEither way, thank you for your time.\n\nBest,",
   "kpis": [
    {
-    "area": "Product",
-    "kpi": "Activation and retention",
-    "what_they_get": "Where users drop off or churn, and which product changes would likely move the numbers most, with an estimated revenue range."
+    "area": "KPI",
+    "kpi": "activation",
+    "what_they_get": ""
    },
    {
-    "area": "Product",
-    "kpi": "Time to ship key features",
-    "what_they_get": "What slows the roadmap down and how to focus it on what customers pay for."
+    "area": "KPI",
+    "kpi": "retention",
+    "what_they_get": ""
    },
    {
-    "area": "Go-to-market",
-    "kpi": "Ideal customer profile and positioning",
-    "what_they_get": "A sharper definition of who buys, why, and the message that wins them."
+    "area": "KPI",
+    "kpi": "time to ship features",
+    "what_they_get": ""
    },
    {
-    "area": "Go-to-market",
-    "kpi": "CAC payback, conversion rate, sales cycle length",
-    "what_they_get": "Which channels pay back fastest and where deals stall, with an estimate of the effect on runway."
+    "area": "KPI",
+    "kpi": "ideal customer",
+    "what_they_get": ""
    },
    {
-    "area": "Market potential",
-    "kpi": "TAM / SAM / SOM and the next segment",
-    "what_they_get": "A bottom-up market sizing with assumptions shown (reusable in an investor deck) and the most reachable next segment."
+    "area": "KPI",
+    "kpi": "cost to win a customer",
+    "what_they_get": ""
+   },
+   {
+    "area": "KPI",
+    "kpi": "conversion",
+    "what_they_get": ""
+   },
+   {
+    "area": "KPI",
+    "kpi": "sales cycle",
+    "what_they_get": ""
+   },
+   {
+    "area": "KPI",
+    "kpi": "market size",
+    "what_they_get": ""
    }
-  ],
-  "intro_offer_variants": {
-   "ST-1": "I'm Jordan at Damasol. I work with founders as a go-to-market architect and business developer, shaping the ideal customer, message and channels that turn early traction into repeatable growth. If {{Company}} had to double pipeline next quarter, which channel would you bet on?\n\nI'd like to offer one or two free working sessions to evaluate {{Company}}'s technology, business processes and market potential. You leave with your top 3 opportunities, each with an estimated impact on revenue, hours or runway. Estimates, not promises.",
-   "ST-2": "I'm Jordan at Damasol, a go-to-market architect and business developer for early-stage companies. I help founders design how they sell and scale. The setup that won your first customers rarely carries the next stage of growth. Which part of {{Company}} still runs on founder time: selling, onboarding or delivery?\n\nLet's look at it together in one or two free working sessions covering your technology, business processes and market potential. You leave with your top 3 opportunities, each with an estimated impact on revenue, hours or runway. Estimates, not promises.",
-   "ST-3": "I'm Jordan at Damasol, a business and go-to-market architect for early-stage companies. I help founders find channels and partners that grow revenue without burning runway. Before {{Company}} spends more on ads and outbound, which partner, segment or channel could bring customers in at lower cost?\n\nI'm offering one or two free working sessions on {{Company}}'s product and technology, business processes and market potential. You leave with your top 3 growth opportunities, each with an estimated impact in dollars or months of runway. Estimates, not promises."
-  },
-  "intro_offer_selected": "ST-1",
-  "first_paragraph_variants": {
-   "ST-1": "I'm Jordan from Damasol. Our team works with founders as business architects, go-to-market architects and business developers, looking at the company as a whole: product, technology, go-to-market, operations and partnerships. Together we map what is driving {{Company}}'s traction, what is holding it back and how the pieces connect, so the next level becomes clear.",
-   "ST-2": "Founders usually see their company through whatever is most urgent this week. An outside view of the whole can help: how product, technology, go-to-market, operations and partnerships affect each other. I'm Jordan from Damasol; our team works as business architects, go-to-market architects and business developers, and we help founders see clearly where {{Company}} stands and what its next level could be."
-  },
-  "first_paragraph_selected": "direct"
+  ]
  },
  "sme": {
   "subject_lines": [
    "{{Company}}'s next level",
    "outside view on {{Company}}",
+   "growth evaluation for {{Company}}",
    "{{Company}}: tech, process, market",
-   "hours your team could get back",
    "idea for {{Company}}'s growth"
   ],
-  "body": "Dear {{FirstName}},\n\n{{Hook}} That's why I'm writing.\n\nI'm Jordan from Damasol. Our team works as business architects, go-to-market architects and business developers, and our approach is to look at the whole business, not one department. We have worked with companies, startups and universities, and alongside the European Commission and International Hellenic University.\n\nWe'd like to offer {{Company}} one or two free working sessions. You get:\n- An evaluation of your technology, business processes and market potential\n- An exact picture of how your business works today and the dynamics behind it\n- The next level: where {{Company}} can go from here\n- Your top 3 opportunities, ranked, each with an estimated impact in hours or dollars\n\nKPIs we look at: hours that could be automated, order-to-cash time and days to get paid, gross margin by product, customer retention, online sales, and new products and markets.\n\nNo obligation: all impact figures are estimates, not promises, and any paid follow-on work is optional. [We offer these sessions free because we are growing our US client base.]\n\nWould you be open to a first session in the next couple of weeks?\n\nBest regards,",
-  "follow_up_1": "Dear {{FirstName}},\n\nFollowing up in case my note got buried. In one or two sessions, we would map where {{Company}} loses hours to manual work, where cash gets stuck between order and payment, and which products or markets have the most room to grow.\n\nWhy free? [We are growing our US client base.] From your side: one or two online sessions at a time that suits you.\n\nWould a first session in the next couple of weeks work, or would you prefer a short call first?\n\nBest regards,",
-  "follow_up_2": "Dear {{FirstName}},\n\nI don't want to crowd your inbox, so this is my last note. If an outside look at {{Company}}'s manual workload, cash cycle and growth options would help with next year's planning, just reply \"yes\" and I'll suggest a few times for a first session. If someone else handles operations or growth, a pointer would be appreciated.\n\nEither way, I won't follow up again. Thank you for your time.\n\nBest regards,",
+  "body": "Dear {{FirstName}},\n\n{{Hook}} That's why I'm writing.\n\nI'm Jordan from Damasol, an organization that works with entrepreneurs and growing companies. Our team combines business architecture, go-to-market strategy and business development, and we look at the whole business, not one part of it. We offer {{Company}} a free evaluation in one or two working sessions: you get an outside view of your technology, business processes and market potential, a clear read on the dynamics and strengths that drive your growth, and the opportunities with the most potential to take you to the next level, including where AI can make a real difference. You keep everything we find, with no obligation, and you benefit from our experience with companies, startups and universities across different markets.\n\nKPIs we look at include hours that could be automated, order-to-cash time and days to get paid, gross margin by product, customer retention, online sales, and new products and markets. We have also worked alongside the European Commission and International Hellenic University.\n\nWould you be open to a first session in the next couple of weeks?\n\nBest regards,",
+  "follow_up_1": "Dear {{FirstName}},\n\nA quick follow-up in case my note got buried. The free evaluation is one or two working sessions on {{Company}}'s technology, business processes and market potential, focused on what drives your growth and where your next opportunities are, including AI. You keep everything we find, with no obligation.\n\nWould a first session in the next couple of weeks work?\n\nBest regards,",
+  "follow_up_2": "Dear {{FirstName}},\n\nI don't want to crowd your inbox, so this is my last note. If an outside view of {{Company}}'s growth opportunities would be useful, just reply \"yes\" and I'll suggest a few times for a first session. If someone else on your team is the right person, a pointer would be appreciated.\n\nEither way, thank you for your time.\n\nBest regards,",
   "kpis": [
    {
-    "area": "Business processes",
-    "kpi": "Manual hours per week that could be automated",
-    "what_they_get": "Repetitive tasks (order entry, invoicing, reporting, approvals) ranked by hours, with an estimate of the annual hours and payroll cost that could be freed."
+    "area": "KPI",
+    "kpi": "hours that could be automated",
+    "what_they_get": ""
    },
    {
-    "area": "Business processes / cash",
-    "kpi": "Order-to-cash time and DSO (days to get paid)",
-    "what_they_get": "Where orders and invoices stall, with an estimate of the days that could be cut and the cash that could be freed."
+    "area": "KPI",
+    "kpi": "order-to-cash time and days to get paid",
+    "what_they_get": ""
    },
    {
-    "area": "Profitability",
-    "kpi": "Gross margin by product line",
-    "what_they_get": "Which products really make money and where margin leaks."
+    "area": "KPI",
+    "kpi": "gross margin by product",
+    "what_they_get": ""
    },
    {
-    "area": "Market potential",
-    "kpi": "Customer retention and share of sales won online",
-    "what_they_get": "Revenue at stake from customers who stop buying, and how much of the market is reachable online."
+    "area": "KPI",
+    "kpi": "customer retention",
+    "what_they_get": ""
    },
    {
-    "area": "Market potential / go-to-market",
-    "kpi": "New products or markets with the most potential",
-    "what_they_get": "The most promising growth move and a go-to-market outline for it, with an estimated revenue range."
+    "area": "KPI",
+    "kpi": "online sales",
+    "what_they_get": ""
+   },
+   {
+    "area": "KPI",
+    "kpi": "new products and markets",
+    "what_they_get": ""
    }
-  ],
-  "intro_offer_variants": {
-   "SME-1": "I'm Jordan at Damasol, a business and go-to-market architect and business developer. I help companies decide which customers to pursue, what to say and where to sell. A question I ask owners: is your sales effort going to your most profitable customers, or just your most familiar ones?\n\nI'd like to offer one or two free working sessions to evaluate {{Company}}'s technology, business processes and market potential. You leave with your top 3 opportunities, ranked, each with an estimated impact in dollars or hours. Estimates, not promises.",
-   "SME-2": "I'm Jordan at Damasol, a go-to-market architect and business developer. I help established companies build new revenue through partners, channels and new segments, with the operations to support it. Which customers could {{Company}} reach through a partner's sales network that it can't reach today?\n\nI'm offering one or two free working sessions on {{Company}}'s technology, business processes and market potential. You keep the result whether or not we work together: your top 3 opportunities, each with an estimated impact in hours or dollars. Estimates, not promises.",
-   "SME-3": "I'm Jordan at Damasol, a business developer and go-to-market architect. I help companies find their next line of revenue and build the operations to deliver it. Where will {{Company}}'s next major account come from: a new segment, a distribution partner or a product your customers already ask for?\n\nI'd like to offer one or two free working sessions to evaluate {{Company}}'s technology, business processes and market potential. You leave with your top 3 opportunities, ranked, each with an estimated impact in hours or dollars. Estimates, not promises.",
-   "SME-4": "I'm Jordan at Damasol, a business and go-to-market architect and business developer. I design how companies are built to grow. A direct question: if {{Company}} doubled its orders next year, what would break first: your people, your systems or your cash flow?\n\nLet's find out in one or two free working sessions covering your technology, business processes and market potential. You get your top 3 opportunities, each with an estimated impact in hours or dollars. These are estimates, not promises.",
-   "SME-5": "I'm Jordan at Damasol, a business architect and business developer. I connect where a company can grow with how it runs. If {{Company}} landed a major new customer or product line next quarter, could your order, billing and reporting processes keep up without adding headcount?\n\nI'd like to offer one or two free working sessions to find out, assessing {{Company}}'s technology, business processes and market potential side by side. You leave with your top 3 opportunities, each with an estimated impact in hours or dollars. Estimates, not promises."
-  },
-  "intro_offer_selected": "SME-1",
-  "first_paragraph_variants": {
-   "SME-1": "I'm Jordan from Damasol. Our team works with owners as business architects, go-to-market architects and business developers, looking at the company as a whole: strategy, technology, operations, marketing, sales, partnerships and new markets. Together we map how these pieces affect each other, so you can see clearly how {{Company}} works today and what its next level could look like.",
-   "SME-2": "You know {{Company}} better than anyone. What we can add is an outside view of the whole picture: how strategy, technology, operations, marketing, sales and new markets work together, where growth comes from and where it slows down. I'm Jordan from Damasol; our team works as business architects, go-to-market architects and business developers, helping owners see their next level clearly.",
-   "SME-3": "I'm Jordan from Damasol. We help established companies look at their business as a whole, from strategy and technology to operations, marketing, partnerships and new markets, and understand how each part drives the others. Our role is part business architect, part go-to-market architect and part business developer: helping you see where {{Company}} stands today and what the next level could be."
-  },
-  "first_paragraph_selected": "direct"
+  ]
  },
  "signature": "Jordan T. [Last name]\n[Title], Damasol Limited\ndamasol.io | jordan.t@damasol.io | [phone]",
  "footer": "--\nThis is a business offer from Damasol Limited, [postal address]. You are receiving it because of your role at {{Company}}. We found your business contact details in public sources (such as your company website or professional profiles) and use them, on the basis of legitimate interest, only to contact you about our services. To opt out, reply \"unsubscribe\" and we will not contact you again; you can also ask us to delete your details at any time. Privacy policy and your rights: damasol.io/privacy-policy",
  "placeholders_to_confirm": [
-  "[postal address]: a valid postal address is legally required in every email (US CAN-SPAM). Any valid address works, e.g. a US PO box or virtual mailbox; it does not have to show Cyprus.",
-  "[Last name], [Title], [phone] in the signature.",
-  "Reason the sessions are free (body + follow-up 1): confirm or replace the bracketed sentence.",
-  "Exact wording of the European Commission / International Hellenic University relationship ('worked alongside' unless a programme name is given).",
-  "Ethileo may be named as Damasol's own SaaS (startup version).",
-  "damasol.io/privacy-policy should include a short B2B outreach section (GDPR Art. 14)."
+  "[postal address]: a valid postal address is legally required in every email (US CAN-SPAM); a US PO box or virtual mailbox is fine.",
+  "[Last name], [Title], [phone] in the signature."
  ]
 }

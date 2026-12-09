@@ -1,11 +1,11 @@
 {
  "startup": {
   "subject_lines": [
-   "what breaks first at {{Company}}?",
+   "{{Company}}'s next level",
    "outside view on {{Company}}",
+   "{{Company}}: tech, process, market",
    "{{Company}}'s go-to-market",
-   "{{Company}}'s next stage",
-   "{{Company}}: product, process, market"
+   "{{Company}}'s next stage"
   ],
   "body": "Dear {{FirstName}},\n\n{{Hook}} That's why I'm writing.\n\nI'm Jordan from Damasol. Our team works with founders as business architects, go-to-market architects and business developers, and our approach is to look at the whole company, not one function. We have built products and go-to-market strategies with companies, startups and universities, and we run our own SaaS platform, Ethileo.\n\nWe'd like to offer {{Company}} one or two free working sessions. You get:\n- An evaluation of your technology, business processes and market potential\n- An exact picture of how your business works today and the dynamics behind it\n- The next level: where {{Company}} can go from here\n- Your top 3 opportunities, ranked, each with an estimated impact in hours, dollars or runway\n\nKPIs we look at: activation, retention, time to ship features, ideal customer, cost to win a customer, conversion, sales cycle and market size.\n\nNo obligation: all impact figures are estimates, not promises, and any paid follow-on work is optional. [We offer these sessions free because we are growing our US client base.]\n\nWould you be open to a first session in the next couple of weeks?\n\nBest,",
   "follow_up_1": "Dear {{FirstName}},\n\nA quick follow-up in case my note got buried. In one or two sessions, we would map {{Company}}'s product, go-to-market and market potential with you, then rank the 3 changes likely to matter most for revenue and runway.\n\nWhy free? [We are growing our US client base.] From your side: one or two online sessions at a time that suits you.\n\nWould a first session in the next couple of weeks work?\n\nBest,",
@@ -51,13 +51,13 @@
  },
  "sme": {
   "subject_lines": [
+   "{{Company}}'s next level",
+   "outside view on {{Company}}",
+   "{{Company}}: tech, process, market",
    "hours your team could get back",
-   "outside view on {{Company}}'s operations",
-   "{{Company}}'s order-to-cash time",
-   "idea for {{Company}}'s growth",
-   "{{Company}}: process, tech, market"
+   "idea for {{Company}}'s growth"
   ],
-  "body": "Dear {{FirstName}},\n\n{{Hook}} That's why I'm writing.\n\nI'm Jordan from Damasol. Our team works as business architects, go-to-market architects and business developers, and our approach is to look at the whole business, not one department. Our team has worked with companies, startups and universities, including work alongside the European Commission and International Hellenic University.\n\nWe'd like to offer {{Company}} one or two free working sessions. You get:\n- An evaluation of your technology, business processes and market potential\n- An exact picture of how your business works today and the dynamics behind it\n- The next level: where {{Company}} can go from here\n- Your top 3 opportunities, ranked, each with an estimated impact in hours or dollars\n\nKPIs we look at: hours that could be automated, order-to-cash time and days to get paid, gross margin by product, customer retention, online sales, and new products and markets.\n\nNo obligation: all impact figures are estimates, not promises, and any paid follow-on work is optional. [We offer these sessions free because we are growing our US client base.]\n\nWould you be open to a first session in the next couple of weeks?\n\nBest regards,",
+  "body": "Dear {{FirstName}},\n\n{{Hook}} That's why I'm writing.\n\nI'm Jordan from Damasol. Our team works as business architects, go-to-market architects and business developers, and our approach is to look at the whole business, not one department. We have worked with companies, startups and universities, and alongside the European Commission and International Hellenic University.\n\nWe'd like to offer {{Company}} one or two free working sessions. You get:\n- An evaluation of your technology, business processes and market potential\n- An exact picture of how your business works today and the dynamics behind it\n- The next level: where {{Company}} can go from here\n- Your top 3 opportunities, ranked, each with an estimated impact in hours or dollars\n\nKPIs we look at: hours that could be automated, order-to-cash time and days to get paid, gross margin by product, customer retention, online sales, and new products and markets.\n\nNo obligation: all impact figures are estimates, not promises, and any paid follow-on work is optional. [We offer these sessions free because we are growing our US client base.]\n\nWould you be open to a first session in the next couple of weeks?\n\nBest regards,",
   "follow_up_1": "Dear {{FirstName}},\n\nFollowing up in case my note got buried. In one or two sessions, we would map where {{Company}} loses hours to manual work, where cash gets stuck between order and payment, and which products or markets have the most room to grow.\n\nWhy free? [We are growing our US client base.] From your side: one or two online sessions at a time that suits you.\n\nWould a first session in the next couple of weeks work, or would you prefer a short call first?\n\nBest regards,",
   "follow_up_2": "Dear {{FirstName}},\n\nI don't want to crowd your inbox, so this is my last note. If an outside look at {{Company}}'s manual workload, cash cycle and growth options would help with next year's planning, just reply \"yes\" and I'll suggest a few times for a first session. If someone else handles operations or growth, a pointer would be appreciated.\n\nEither way, I won't follow up again. Thank you for your time.\n\nBest regards,",
   "kpis": [
